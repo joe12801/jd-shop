@@ -1,0 +1,17 @@
+node_modules/
+BeanCache/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+token.json
+bean_helpcode
+fruit_helpcode_new
+utils/prize/addr_record.csv
+jd_auth_state.json
+jd_activity_report.md
+cookies*.txt
+cookies*.json
+replay*.json
+.DS_Store
+Thumbs.db
