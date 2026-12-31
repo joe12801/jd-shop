@@ -1,0 +1,33 @@
+{
+  "name": "jd-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "青龙面板京东任务库（修复版，适配本地 5.3 签名回退与青龙依赖脚本）",
+  "dependencies": {
+    "tough-cookie": "4.1.4",
+    "ds": "2.0.2",
+    "date-fns": "3.6.0",
+    "axios": "1.7.4",
+    "crypto-js": "4.2.0",
+    "request": "2.88.2",
+    "moment": "2.30.1",
+    "tunnel": "0.0.6",
+    "https-proxy-agent": "5.0.1",
+    "qs": "6.11.0",
+    "got": "11.8.6",
+    "http-cookie-agent": "5.0.3",
+    "dotenv": "16.4.5",
+    "big-integer": "1.6.52",
+    "console-table-printer": "2.12.1",
+    "crc": "3.8.0",
+    "iconv-lite": "0.6.3",
+    "ini": "4.1.1",
+    "socks-proxy-agent": "7.0.0",
+    "global-agent": "3.0.0",
+    "redis": "3.1.2",
+    "jsdom": "24.1.1"
+  },
+  "optionalDependencies": {
+    "sharp": "0.32.6"
+  }
+}
